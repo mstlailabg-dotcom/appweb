@@ -14,6 +14,33 @@ export function hexToRgb(hex: string) {
   return `${r} ${g} ${b}`;
 }
 
+export function mixHex(hex: string, targetHex: string, weight: number) {
+  const normalized = Math.min(1, Math.max(0, weight));
+  const source = hex.replace("#", "");
+  const target = targetHex.replace("#", "");
+
+  const sourceValue = Number.parseInt(source, 16);
+  const targetValue = Number.parseInt(target, 16);
+
+  const sourceRgb = {
+    r: (sourceValue >> 16) & 255,
+    g: (sourceValue >> 8) & 255,
+    b: sourceValue & 255,
+  };
+
+  const targetRgb = {
+    r: (targetValue >> 16) & 255,
+    g: (targetValue >> 8) & 255,
+    b: targetValue & 255,
+  };
+
+  const r = Math.round(sourceRgb.r + (targetRgb.r - sourceRgb.r) * normalized);
+  const g = Math.round(sourceRgb.g + (targetRgb.g - sourceRgb.g) * normalized);
+  const b = Math.round(sourceRgb.b + (targetRgb.b - sourceRgb.b) * normalized);
+
+  return `${r} ${g} ${b}`;
+}
+
 export function formatDate(date: string) {
   return new Intl.DateTimeFormat("en-US", {
     month: "long",

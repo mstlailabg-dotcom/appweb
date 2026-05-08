@@ -1,0 +1,308 @@
+{
+  "Brand": {
+    "appName": "مستر شاتس",
+    "taglineShort": "تطبيق المحادثات المميز للفرق والمجتمعات الحديثة."
+  },
+  "Nav": {
+    "home": "الرئيسية",
+    "features": "المزايا",
+    "blog": "المدونة",
+    "developers": "المطورون",
+    "careers": "الوظائف",
+    "donate": "تبرع",
+    "language": "اللغة"
+  },
+  "Navbar": {
+    "tagline": "محادثات جوال مميزة",
+    "language": "اللغة"
+  },
+  "Hero": {
+    "eyebrow": "منصة مراسلة جوال مميزة",
+    "title": "مراسلة هادئة وسينمائية لمن يهتمون بإحساس البرمجيات.",
+    "tagline": "يجمع مستر شاتس بين الخصوصية والأناقة البصرية والأدوات المدروسة في تجربة جوال مصقولة.",
+    "description": "مصمم للفرق والمبدعين والمجتمعات التي تريد تطبيق مراسلة ذو ذوق. كل واجهة محسّنة للوضوح والسرعة والثقة.",
+    "primaryCta": "حمّل التطبيق",
+    "secondaryCta": "انضم إلى قائمة الانتظار",
+    "statLabel": "طلبات الوصول المبكر",
+    "statValue": "28K+",
+    "whySwitchTitle": "لماذا ينتقل الناس إلينا",
+    "whySwitchDescription": "محادثات أنظف، مشاركة وسائط أرقى، وواجهة جوال ذات أجواء حقيقية.",
+    "platformIos": "iOS",
+    "platformAndroid": "Android",
+    "platformWaitlist": "قائمة الانتظار متاحة",
+    "platformApi": "واجهة Mr Chats قريبًا"
+  },
+  "Showcase": {
+    "eyebrow": "استعراض التطبيق",
+    "title": "كل شاشة تبدو مقصودة التصميم.",
+    "description": "من أول رسالة إلى آخر إشعار، صُممت كل واجهة لتبدو مميزة ومفيدة ومتوازنة الإيقاع.",
+    "carouselEyebrow": "شريط العرض",
+    "carouselTitle": "واجهات جاهزة للحركة",
+    "carouselDescription": "شريط أفقي من الشاشات المصقولة لإبراز المزايا وقصص الإطلاق وعروض المستثمرين.",
+    "sceneLabel": "المشهد"
+  },
+  "Features": {
+    "eyebrow": "المزايا",
+    "title": "مصنوع كتطبيق رائد لا كقالب جاهز.",
+    "description": "أساس مصقول للمراسلة الآمنة والتعاون التعبيري والنمو النظيف المناسب للإدارة.",
+    "items": {
+      "private": {
+        "title": "الخصوصية افتراضيًا",
+        "description": "تبدو المحادثات والوسائط واللحظات أكثر قصدًا مع تدفقات آمنة صُممت للمحادثات الحديثة."
+      },
+      "sync": {
+        "title": "مزامنة فورية",
+        "description": "انتقل بين الهاتف وسطح المكتب دون فقدان السياق أو المسودات أو الإيقاع البصري."
+      },
+      "voice": {
+        "title": "صوت واضح",
+        "description": "مكالمات نقية وصوت محيطي وانتقالات سلسة تجعل كل مكالمة تبدو فاخرة."
+      },
+      "spaces": {
+        "title": "مساحات ذكية",
+        "description": "أنشئ غرف مواضيع ومجموعات ومناطق مشتركة تبقى مرتبة تلقائيًا."
+      },
+      "expression": {
+        "title": "تعبير أغنى",
+        "description": "ردود متحركة ومشاركة جاهزة للملصقات وثيمات شخصية تجعل الصندوق البريدي أكثر إنسانية."
+      },
+      "control": {
+        "title": "تحكم مركّز",
+        "description": "رشّح الضوضاء وثبّت المهم واختر بدقة كيف يبدو التطبيق وكيف يشعر."
+      },
+      "media": {
+        "title": "وسائط سريعة",
+        "description": "أرسل الصور والملفات والروابط مع معاينات تفتح بسرعة حتى على الشبكات الأبطأ."
+      },
+      "developer": {
+        "title": "جاهز للمطورين",
+        "description": "واجهة API حديثة وويب هوكس وأدوات فريق تجعل التطبيق مفتوحًا للمبدعين والتكاملات."
+      }
+    }
+  },
+  "Workflow": {
+    "eyebrow": "سير العمل",
+    "title": "كيف يعمل",
+    "description": "رحلة سلسة من التثبيت إلى الاستخدام اليومي، مصممة لبدء سريع واحتفاظ عميق.",
+    "items": {
+      "create": {
+        "title": "أنشئ مساحتك",
+        "description": "ابدأ بملفك الشخصي، واختر ثيمًا بصريًا، وادعُ الأشخاص الأهم بالنسبة لك."
+      },
+      "organize": {
+        "title": "نظّم المحادثات",
+        "description": "استخدم الغرف والتثبيت السريع والتحكم الذكي في الوارد لفصل العمل عن الحياة."
+      },
+      "share": {
+        "title": "شارك بثراء",
+        "description": "أرسل الصوت والوسائط والروابط والملفات عبر واجهات محسّنة للسرعة والوضوح."
+      },
+      "grow": {
+        "title": "نمُ بثقة",
+        "description": "توسع بأدوات المطورين وميزات المجتمع وتجربة إعدادات مبنية على الثقة."
+      }
+    }
+  },
+  "Home": {
+    "developersEyebrow": "المطورون",
+    "developersTitle": "واجهة API تبدو مصقولة بقدر التطبيق نفسه.",
+    "developersDescription": "أنشئ بوتات المجتمع وأدوات الإشراف ولوحات التحليل وتدفقات الانضمام المخصصة مع تجربة مطور نظيفة.",
+    "developersCta": "استكشف وصول المطورين",
+    "badges": {
+      "webhooks": "ويب هوكس",
+      "restApi": "REST API",
+      "roleSync": "مزامنة الأدوار",
+      "moderation": "أحداث الإشراف",
+      "oauth": "جاهز لـ OAuth"
+    },
+    "careersTitle": "الوظائف",
+    "careersDescription": "نحن نبني بعناية عبر المنتج والحركة والمجتمع والبنية التحتية.",
+    "careersMeta": "ملائم للعمل عن بعد، يركز على الحرفة، ويشحن بتأنٍ.",
+    "donateTitle": "تبرع",
+    "donateDescription": "ادعم الأدوات التي تضع الخصوصية أولًا، وتعليم المبدعين، وتطوير المنتجات المستدام.",
+    "donateMeta": "خارطة طريق مدعومة من المجتمع"
+  },
+  "BlogPreview": {
+    "eyebrow": "المجلة",
+    "title": "أفكار جديدة من فريق المنتج.",
+    "description": "تحديثات وملاحظات إطلاق وفلسفة تصميم وقصص بنية تحتية للمراسلة تُنشر من لوحة الإدارة المدمجة.",
+    "viewAll": "عرض جميع المقالات",
+    "readArticle": "اقرأ المقال"
+  },
+  "BlogIndex": {
+    "eyebrow": "المدونة",
+    "title": "قصص ما وراء المنتج.",
+    "description": "ملاحظات الإطلاق وقرارات التصميم وتحديثات الهندسة وأفكار المنتجات المميزة المنشورة من CMS المدمج.",
+    "readArticle": "اقرأ المقال",
+    "notFound": "المقال غير موجود"
+  },
+  "Cta": {
+    "eyebrow": "تنزيل + قائمة انتظار",
+    "title": "حمّل التطبيق واجلب فريقك إلى صندوق وارد أكثر هدوءًا.",
+    "description": "متوفر على iPhone وAndroid، مع انتقال عبر QR للتثبيت الفوري وقائمة انتظار للإصدارات القادمة.",
+    "appStoreLabel": "نزّل من App Store",
+    "googlePlayLabel": "احصل عليه من Google Play",
+    "qrLabel": "انتقال عبر QR",
+    "qrDescription": "امسح الرمز على سطح المكتب للانتقال مباشرة إلى تدفق التنزيل على الهاتف."
+  },
+  "Waitlist": {
+    "nameLabel": "الاسم",
+    "namePlaceholder": "اسمك",
+    "emailLabel": "البريد الإلكتروني",
+    "emailPlaceholder": "you@example.com",
+    "messageLabel": "رسالة",
+    "optional": "(اختياري)",
+    "messagePlaceholder": "أخبرنا كيف تخطط لاستخدام التطبيق.",
+    "submit": "انضم إلى قائمة الانتظار",
+    "submitting": "جارٍ الإرسال...",
+    "success": "أنت الآن في القائمة. سنتواصل معك عندما يصبح الإصدار التالي جاهزًا.",
+    "defaultError": "حدث خطأ ما."
+  },
+  "Footer": {
+    "title": "مستر شاتس",
+    "description": "مراسلة جوال مميزة بلغة بصرية حادة وتحكم مدروس وأسس آمنة.",
+    "navigation": "التنقل",
+    "languages": "اللغات",
+    "blogIndex": "فهرس المدونة",
+    "admin": "الإدارة",
+    "copyright": "حقوق النشر 2026 مستر شاتس. جميع الحقوق محفوظة."
+  },
+  "AdminAuth": {
+    "badge": "إدارة Mr Chats",
+    "emailLabel": "بريد المدير",
+    "emailPlaceholder": "admin@example.com",
+    "passwordLabel": "كلمة المرور",
+    "passwordPlaceholder": "8 أحرف على الأقل",
+    "storageModeTitle": "وضع تخزين Supabase",
+    "storageModeDescription": "تخزين Supabase الجاهز للإنتاج مفعّل افتراضيًا. يقوم المُثبّت بإنشاء حساب المدير وحشو جداول المحتوى والمدونة وقائمة الانتظار والجلسات تلقائيًا.",
+    "working": "جارٍ العمل...",
+    "defaultError": "حدث خطأ ما.",
+    "installTitle": "مُثبّت التشغيل الأول",
+    "installDescription": "أنشئ حساب المدير لـ /myrifat وابدأ CMS والمدونة والتحكم بالثيم وقائمة الانتظار المبنية على Supabase.",
+    "installButton": "أكمل الإعداد",
+    "loginTitle": "وصول إداري آمن",
+    "loginDescription": "سجّل الدخول لإدارة محتوى الصفحة ورفع الصور ونشر المدونات ومراجعة طلبات قائمة الانتظار.",
+    "loginButton": "ادخل إلى اللوحة"
+  },
+  "Admin": {
+    "tabs": {
+      "content": "المحتوى",
+      "visuals": "المرئيات",
+      "blog": "المدونة",
+      "waitlist": "قائمة الانتظار"
+    },
+    "headerEyebrow": "لوحة الإدارة",
+    "headerTitle": "أدر تجربة الصفحة المميزة بالكامل من مكان واحد.",
+    "headerDescription": "حدّث نصوص البطل والألوان واللقطات وروابط التذييل والمقالات وإدخالات قائمة الانتظار. يتم حفظ التغييرات في Supabase مع حماية آمنة للمسارات.",
+    "signedInAs": "تم تسجيل الدخول باسم",
+    "latestWaitlist": "أحدث إدخال في قائمة الانتظار",
+    "noSubmissions": "لا توجد طلبات بعد",
+    "refresh": "تحديث",
+    "logout": "تسجيل الخروج",
+    "waitlistCount": "قائمة الانتظار",
+    "blogsCount": "المدونات",
+    "globalContentTitle": "المحتوى العام",
+    "globalContentDescription": "الهوية، ونصوص الشريط العلوي، ونصوص البطل، وتسميات الدعوة للإجراء، وتفاصيل التذييل.",
+    "sectionsFooterTitle": "الأقسام والتذييل",
+    "sectionsFooterDescription": "حرّر عناوين العرض ونصوص الأقسام ونصوص CTA وتسميات التنقل وروابط التواصل.",
+    "themeControlsTitle": "التحكم في الثيم",
+    "themeControlsDescription": "حدّث لوحة الألوان الرئيسية وألوان السطح المستخدمة في الموقع.",
+    "heroMediaTitle": "نماذج البطل وQR",
+    "heroMediaDescription": "ألصق روابط الصور أو ارفع أصولًا جديدة مباشرة إلى التخزين المدعوم بـ Supabase.",
+    "featureMediaTitle": "بطاقات المزايا والخطوات واللقطات",
+    "featureMediaDescription": "حرّر أصول العرض والمحتوى المرتبط بكل سطح بصري.",
+    "postsTitle": "المقالات",
+    "postsDescription": "اختر مقالة موجودة أو أنشئ واحدة جديدة.",
+    "editorTitle": "المحرر",
+    "editorDescription": "أدر بيانات المقالات وصور الغلاف والمحتوى الطويل.",
+    "waitlistTitle": "طلبات قائمة الانتظار",
+    "waitlistDescription": "طلبات انضمام محفوظة بأمان في Supabase مع التحقق والحماية من الرسائل المزعجة.",
+    "buttons": {
+      "addItem": "أضف عنصرًا",
+      "addLink": "أضف رابطًا",
+      "addFeature": "أضف ميزة",
+      "addStep": "أضف خطوة",
+      "addScreenshot": "أضف لقطة",
+      "remove": "إزالة",
+      "saveSiteContent": "احفظ محتوى الموقع",
+      "saveVisualSettings": "احفظ الإعدادات المرئية",
+      "upload": "رفع",
+      "newPost": "مقالة جديدة",
+      "uploadCover": "ارفع الغلاف",
+      "saving": "جارٍ الحفظ...",
+      "updateBlog": "حدّث المقالة",
+      "publishBlog": "انشر المقالة",
+      "delete": "حذف"
+    },
+    "fields": {
+      "appName": "اسم التطبيق",
+      "shortTagline": "الشعار القصير",
+      "languageLabel": "تسمية اللغة",
+      "heroEyebrow": "عنوان البطل الصغير",
+      "heroTitle": "عنوان البطل",
+      "heroTagline": "شعار البطل",
+      "heroDescription": "وصف البطل",
+      "primaryCta": "CTA الأساسي",
+      "secondaryCta": "CTA الثانوي",
+      "heroStatLabel": "تسمية الإحصائية",
+      "heroStatValue": "قيمة الإحصائية",
+      "showcaseHeading": "عنوان العرض",
+      "showcaseDescription": "وصف العرض",
+      "featuresHeading": "عنوان المزايا",
+      "featuresDescription": "وصف المزايا",
+      "stepsHeading": "عنوان الخطوات",
+      "stepsDescription": "وصف الخطوات",
+      "blogHeading": "عنوان المدونة",
+      "blogDescription": "وصف المدونة",
+      "ctaTitle": "عنوان CTA",
+      "ctaDescription": "وصف CTA",
+      "footerTitle": "عنوان التذييل",
+      "footerDescription": "وصف التذييل",
+      "navigationItems": "عناصر التنقل",
+      "socialLinks": "روابط التواصل",
+      "features": "المزايا",
+      "howItWorksSteps": "خطوات كيف يعمل",
+      "screenshots": "اللقطات",
+      "title": "العنوان",
+      "slug": "الرابط المختصر",
+      "excerpt": "المقتطف",
+      "category": "الفئة",
+      "readTime": "وقت القراءة",
+      "publishDate": "تاريخ النشر",
+      "coverImageUrl": "رابط صورة الغلاف",
+      "content": "المحتوى",
+      "date": "التاريخ",
+      "name": "الاسم",
+      "email": "البريد الإلكتروني",
+      "message": "الرسالة"
+    },
+    "placeholders": {
+      "newItem": "عنصر جديد",
+      "newLink": "جديد",
+      "newFeature": "ميزة جديدة",
+      "newFeatureDescription": "صف هذه الميزة.",
+      "newStep": "خطوة جديدة",
+      "newStepDescription": "صف هذه الخطوة.",
+      "newScreen": "شاشة جديدة",
+      "newScreenDescription": "صف هذه الشاشة.",
+      "startHere": "## ابدأ من هنا\n\nاكتب محتوى المقالة هنا.",
+      "noMessage": "لا توجد رسالة"
+    },
+    "messages": {
+      "siteContentSaved": "تم حفظ محتوى الموقع.",
+      "saveFailed": "فشل الحفظ.",
+      "blogUpdated": "تم تحديث المقالة.",
+      "blogCreated": "تم إنشاء المقالة.",
+      "blogSaveFailed": "فشل حفظ المقالة.",
+      "deleteConfirm": "هل تريد حذف هذه المقالة؟",
+      "blogDeleted": "تم حذف المقالة.",
+      "deleteFailed": "فشل الحذف.",
+      "waitlistRefreshed": "تم تحديث قائمة الانتظار.",
+      "refreshFailed": "فشل التحديث.",
+      "heroImageUploaded": "تم رفع صورة البطل.",
+      "qrImageUploaded": "تم رفع صورة QR.",
+      "screenshotUploaded": "تم رفع اللقطة.",
+      "blogCoverUploaded": "تم رفع غلاف المقالة."
+    }
+  }
+}

@@ -23,7 +23,7 @@ export async function installAdmin(email: string, password: string) {
     installed: true,
     email: email.toLowerCase(),
     passwordHash,
-    storageMode: "json",
+    storageMode: "supabase",
     createdAt: new Date().toISOString(),
   });
 }
@@ -98,4 +98,3 @@ export async function requireAdminSession() {
     redirect("/myrifat");
   }
 }
-

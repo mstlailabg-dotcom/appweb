@@ -3,28 +3,54 @@
 @tailwind utilities;
 
 :root {
-  --surface: 7 17 31;
-  --surface-strong: 4 10 20;
-  --surface-soft: 14 28 45;
-  --border: 255 255 255;
-  --text: 247 251 255;
-  --muted: 185 199 217;
+  --surface-dark: 7 17 31;
+  --surface-strong-dark: 4 10 20;
+  --surface-soft-dark: 14 28 45;
+  --border-dark: 255 255 255;
+  --text-dark: 247 251 255;
+  --muted-dark: 185 199 217;
+  --surface-light: 245 248 255;
+  --surface-strong-light: 229 236 246;
+  --surface-soft-light: 255 255 255;
+  --border-light: 9 17 31;
+  --text-light: 10 20 36;
+  --muted-light: 89 101 120;
+  --surface: var(--surface-light);
+  --surface-strong: var(--surface-strong-light);
+  --surface-soft: var(--surface-soft-light);
+  --border: var(--border-light);
+  --text: var(--text-light);
+  --muted: var(--muted-light);
   --accent: 104 225 253;
   --accent-2: 246 211 101;
   --accent-3: 139 92 246;
+  --grid-line: 10 20 36;
 }
 
 html {
   scroll-behavior: smooth;
 }
 
-html[data-theme="light"] {
-  --surface: 245 248 255;
-  --surface-strong: 229 236 246;
-  --surface-soft: 255 255 255;
-  --border: 9 17 31;
-  --text: 10 20 36;
-  --muted: 89 101 120;
+html.dark {
+  --surface: var(--surface-dark);
+  --surface-strong: var(--surface-strong-dark);
+  --surface-soft: var(--surface-soft-dark);
+  --border: var(--border-dark);
+  --text: var(--text-dark);
+  --muted: var(--muted-dark);
+  --grid-line: 255 255 255;
+  color-scheme: dark;
+}
+
+html.light {
+  --surface: var(--surface-light);
+  --surface-strong: var(--surface-strong-light);
+  --surface-soft: var(--surface-soft-light);
+  --border: var(--border-light);
+  --text: var(--text-light);
+  --muted: var(--muted-light);
+  --grid-line: 10 20 36;
+  color-scheme: light;
 }
 
 body {
@@ -56,20 +82,26 @@ body {
   position: absolute;
   inset: 0;
   pointer-events: none;
-  background-image: linear-gradient(rgb(255 255 255 / 0.04) 1px, transparent 1px),
-    linear-gradient(90deg, rgb(255 255 255 / 0.04) 1px, transparent 1px);
+  background-image: linear-gradient(rgb(var(--grid-line) / 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(var(--grid-line) / 0.04) 1px, transparent 1px);
   background-size: 72px 72px;
   mask-image: radial-gradient(circle at center, black 34%, transparent 88%);
   opacity: 0.3;
 }
 
+.theme-surface {
+  background-color: rgb(var(--surface-strong) / 0.72);
+}
+
+.theme-surface-soft {
+  background-color: rgb(var(--surface-soft) / 0.78);
+}
+
 .admin-grid textarea,
 .admin-grid input {
-  color-scheme: dark;
+  color-scheme: inherit;
 }
 
-html[data-theme="light"] .admin-grid textarea,
-html[data-theme="light"] .admin-grid input {
-  color-scheme: light;
+html.light .shadow-panel {
+  box-shadow: 0 16px 42px rgba(148, 163, 184, 0.18);
 }
-

@@ -1,16 +1,26 @@
 import { Download, QrCode, SmartphoneCharging } from "lucide-react";
 
-import type { CtaContent } from "@/lib/types";
 import { AnimatedSection } from "@/components/ui/animated-section";
 import { WaitlistForm } from "@/components/waitlist-form";
+import type { CtaContent } from "@/lib/types";
 
-export function CtaSection({ cta }: { cta: CtaContent }) {
+export function CtaSection({
+  eyebrow,
+  qrLabel,
+  qrDescription,
+  cta,
+}: {
+  eyebrow: string;
+  qrLabel: string;
+  qrDescription: string;
+  cta: CtaContent;
+}) {
   return (
     <AnimatedSection id="download" className="px-4 py-20 sm:px-6 lg:py-28">
       <div className="mx-auto grid max-w-7xl gap-8 rounded-[2rem] border border-white/12 bg-white/8 p-6 shadow-panel backdrop-blur-2xl lg:grid-cols-[1.2fr_0.8fr] lg:p-8">
         <div className="space-y-6">
           <span className="inline-flex rounded-full border border-white/12 bg-white/10 px-3 py-1 text-xs uppercase tracking-[0.3em] text-text/60">
-            Download + waitlist
+            {eyebrow}
           </span>
           <h2 className="font-display text-4xl leading-tight text-text lg:text-5xl">{cta.title}</h2>
           <p className="max-w-2xl text-base leading-7 text-text/68">{cta.description}</p>
@@ -32,16 +42,14 @@ export function CtaSection({ cta }: { cta: CtaContent }) {
             </a>
           </div>
 
-          <div className="grid gap-4 rounded-[1.8rem] border border-white/12 bg-slate-950/50 p-5 sm:grid-cols-[auto_1fr]">
+          <div className="grid gap-4 rounded-[1.8rem] border border-white/12 bg-slate-100/80 p-5 sm:grid-cols-[auto_1fr] dark:bg-slate-950/50">
             <img src={cta.qrCodeImage} alt="QR code" className="h-32 w-32 rounded-2xl border border-white/10 bg-white p-3" />
             <div className="self-center">
               <div className="inline-flex items-center gap-2 rounded-full border border-white/12 bg-white/8 px-3 py-1 text-xs uppercase tracking-[0.3em] text-text/60">
                 <QrCode className="h-3.5 w-3.5" />
-                QR handoff
+                {qrLabel}
               </div>
-              <p className="mt-3 text-sm leading-6 text-text/65">
-                Scan the code on desktop to jump directly into the mobile download flow and keep momentum high.
-              </p>
+              <p className="mt-3 text-sm leading-6 text-text/65">{qrDescription}</p>
             </div>
           </div>
         </div>
@@ -53,4 +61,3 @@ export function CtaSection({ cta }: { cta: CtaContent }) {
     </AnimatedSection>
   );
 }
-

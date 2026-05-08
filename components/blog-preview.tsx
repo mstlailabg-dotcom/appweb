@@ -7,24 +7,30 @@ import { AnimatedSection } from "@/components/ui/animated-section";
 import { SectionHeading } from "@/components/ui/section-heading";
 
 export function BlogPreview({
+  eyebrow,
   title,
   description,
+  viewAllLabel,
+  readArticleLabel,
   blogs,
 }: {
+  eyebrow: string;
   title: string;
   description: string;
+  viewAllLabel: string;
+  readArticleLabel: string;
   blogs: BlogPost[];
 }) {
   return (
     <AnimatedSection id="blog" className="px-4 py-20 sm:px-6 lg:py-28">
       <div className="mx-auto max-w-7xl">
         <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
-          <SectionHeading eyebrow="Journal" title={title} description={description} />
+          <SectionHeading eyebrow={eyebrow} title={title} description={description} />
           <Link
             href="/blog"
             className="inline-flex items-center gap-2 self-start rounded-full border border-white/15 bg-white/8 px-5 py-3 text-sm font-medium text-text transition hover:bg-white/12"
           >
-            View all posts
+            {viewAllLabel}
             <ArrowRight className="h-4 w-4" />
           </Link>
         </div>
@@ -45,7 +51,7 @@ export function BlogPreview({
                 <h3 className="mt-4 font-display text-2xl text-text">{post.title}</h3>
                 <p className="mt-3 text-sm leading-6 text-text/65">{post.excerpt}</p>
                 <div className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-text">
-                  Read article
+                  {readArticleLabel}
                   <ArrowRight className="h-4 w-4 transition group-hover:translate-x-1" />
                 </div>
               </div>
@@ -56,4 +62,3 @@ export function BlogPreview({
     </AnimatedSection>
   );
 }
-

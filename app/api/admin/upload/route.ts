@@ -1,10 +1,9 @@
 import path from "node:path";
-import { writeFile } from "node:fs/promises";
 import crypto from "node:crypto";
-import { NextResponse } from "next/server";
 
+import { getErrorMessage, jsonError, jsonSuccess } from "@/lib/api";
 import { hasActiveAdminSession } from "@/lib/auth";
-import { getUploadsDir } from "@/lib/storage";
+import { getSupabaseAdminClient, SUPABASE_UPLOADS_BUCKET } from "@/lib/supabase";
 
 const allowedTypes = new Set(["image/png", "image/jpeg", "image/jpg", "image/webp", "image/svg+xml"]);
 
@@ -30,32 +29,46 @@ function getExtension(fileName: string, mimeType: string) {
 }
 
 export async function POST(request: Request) {
-  if (!(await hasActiveAdminSession())) {
-    return NextResponse.json({ message: "Unauthorized" }, { status: 401 });
+  try {
+    if (!(await hasActiveAdminSession())) {
+      return jsonError("Unauthorized", 401);
+    }
+
+    const formData = await request.formData();
+    const file = formData.get("file");
+
+    if (!(file instanceof File)) {
+      return jsonError("Please upload a file.", 400);
+    }
+
+    if (!allowedTypes.has(file.type)) {
+      return jsonError("Only image uploads are allowed.", 400);
+    }
+
+    if (file.size > 5 * 1024 * 1024) {
+      return jsonError("Please keep files under 5MB.", 400);
+    }
+
+    const extension = getExtension(file.name, file.type);
+    const fileName = `${Date.now()}-${crypto.randomBytes(6).toString("hex")}${extension}`;
+    const storagePath = path.posix.join("admin", new Date().toISOString().slice(0, 10), fileName);
+    const bytes = await file.arrayBuffer();
+    const supabase = getSupabaseAdminClient();
+
+    const uploadResult = await supabase.storage.from(SUPABASE_UPLOADS_BUCKET).upload(storagePath, Buffer.from(bytes), {
+      contentType: file.type,
+      upsert: false,
+    });
+
+    if (uploadResult.error) {
+      throw new Error(uploadResult.error.message);
+    }
+
+    const { data } = supabase.storage.from(SUPABASE_UPLOADS_BUCKET).getPublicUrl(storagePath);
+
+    return jsonSuccess({ message: "Upload complete.", url: data.publicUrl });
+  } catch (error) {
+    console.error("[/api/admin/upload] Failed to upload admin asset", error);
+    return jsonError(getErrorMessage(error, "Unable to upload the image."), 500);
   }
-
-  const formData = await request.formData();
-  const file = formData.get("file");
-
-  if (!(file instanceof File)) {
-    return NextResponse.json({ message: "Please upload a file." }, { status: 400 });
-  }
-
-  if (!allowedTypes.has(file.type)) {
-    return NextResponse.json({ message: "Only image uploads are allowed." }, { status: 400 });
-  }
-
-  if (file.size > 5 * 1024 * 1024) {
-    return NextResponse.json({ message: "Please keep files under 5MB." }, { status: 400 });
-  }
-
-  const uploadsDir = await getUploadsDir();
-  const extension = getExtension(file.name, file.type);
-  const fileName = `${Date.now()}-${crypto.randomBytes(6).toString("hex")}${extension}`;
-  const destination = path.join(uploadsDir, fileName);
-  const bytes = await file.arrayBuffer();
-
-  await writeFile(destination, Buffer.from(bytes));
-
-  return NextResponse.json({ url: `/uploads/${fileName}` });
 }

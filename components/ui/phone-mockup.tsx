@@ -17,10 +17,9 @@ export function PhoneMockup({
       )}
     >
       <div className="pointer-events-none absolute inset-x-10 top-0 h-8 rounded-b-3xl bg-black/70" />
-      <div className="overflow-hidden rounded-[2rem] border border-white/10 bg-slate-950">
+      <div className="overflow-hidden rounded-[2rem] border border-white/10 bg-slate-200 dark:bg-slate-950">
         <img src={src} alt={title} className="h-full w-full object-cover transition duration-500 group-hover:scale-[1.02]" />
       </div>
     </div>
   );
 }
-

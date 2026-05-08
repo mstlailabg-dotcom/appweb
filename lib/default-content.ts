@@ -150,15 +150,15 @@ export const defaultBlogs: BlogPost[] = [
       "## Why calm matters\n\nMessaging products are often built around urgency, but the best products balance immediacy with emotional control.\n\n## Designing with restraint\n\nWe use softer gradients, gentler motion, and generous spacing so content leads while chrome recedes.\n\n## The result\n\nPeople feel faster because the interface stops demanding attention and starts supporting it.",
   },
   {
-    slug: "why-we-built-a-json-first-admin",
-    title: "Why we built a JSON-first admin",
-    excerpt: "A lightweight content layer can still feel powerful when the editing experience is carefully designed.",
+    slug: "why-we-moved-the-admin-to-supabase",
+    title: "Why we moved the admin to Supabase",
+    excerpt: "A lightweight content system can still feel powerful while being production-safe for serverless deployments.",
     category: "Engineering",
     readTime: "6 min read",
     publishedAt: "2026-03-29",
     coverImage: "/mockups/22",
     content:
-      "## Lightweight by design\n\nFor many landing pages, a full database adds complexity before it adds value.\n\n## Practical control\n\nBy pairing structured JSON storage with protected routes, uploads, and strong validation, teams can iterate quickly without backend overhead.\n\n## Easy to evolve\n\nThe architecture stays open to future database migration while remaining deployable today.",
+      "## Why the shift mattered\n\nServerless deployments need storage that survives cold starts, scaling, and immutable filesystems.\n\n## Practical control\n\nSupabase gives the admin panel durable tables, secure uploads, and a simpler deployment story without losing the lightweight editing experience.\n\n## Better in production\n\nThe result is a cleaner path for Vercel deployments, consistent admin sessions, and storage that behaves the same locally and in production.",
   },
   {
     slug: "shipping-motion-that-earns-its-place",
@@ -172,4 +172,3 @@ export const defaultBlogs: BlogPost[] = [
       "## Motion with purpose\n\nEvery reveal, hover, and scroll interaction is mapped to hierarchy or feedback.\n\n## Timing and trust\n\nShort durations, soft easing, and staggered entrances make the site feel premium without feeling slow.\n\n## What we avoid\n\nNoise, novelty for its own sake, and animation that competes with the user’s task.",
   },
 ];
-

@@ -105,7 +105,7 @@ export type AdminConfig = {
   installed: boolean;
   email: string;
   passwordHash: string;
-  storageMode: "json";
+  storageMode: "json" | "supabase";
   createdAt: string;
 };
 
@@ -114,4 +114,3 @@ export type SessionRecord = {
   createdAt: string;
   expiresAt: string;
 };
-

@@ -3,11 +3,14 @@
 import Link from "next/link";
 import { motion } from "framer-motion";
 import { ArrowRight, Download, PlayCircle } from "lucide-react";
+import { useTranslations } from "next-intl";
 
 import { PhoneMockup } from "@/components/ui/phone-mockup";
 import type { HeroContent } from "@/lib/types";
 
 export function Hero({ hero, appName }: { hero: HeroContent; appName: string }) {
+  const t = useTranslations("Hero");
+
   return (
     <section id="home" className="relative overflow-hidden px-4 pb-20 pt-10 sm:px-6 lg:pb-28 lg:pt-16">
       <div className="absolute inset-0 -z-20 bg-hero-glow" />
@@ -53,18 +56,18 @@ export function Hero({ hero, appName }: { hero: HeroContent; appName: string }) 
               <p className="mt-2 font-display text-3xl text-text">{hero.statValue}</p>
             </div>
             <div className="rounded-3xl border border-white/12 bg-white/8 px-5 py-4 backdrop-blur-xl">
-              <p className="text-xs uppercase tracking-[0.24em] text-text/55">Why people switch</p>
+              <p className="text-xs uppercase tracking-[0.24em] text-text/55">{t("whySwitchTitle")}</p>
               <p className="mt-2 max-w-xs text-sm leading-6 text-text/72">
-                Cleaner conversations, refined media sharing, and a mobile interface with real atmosphere.
+                {t("whySwitchDescription")}
               </p>
             </div>
           </div>
 
           <div className="mt-10 flex items-center gap-3 text-sm text-text/55">
-            <span className="rounded-full border border-white/12 px-3 py-1">iOS</span>
-            <span className="rounded-full border border-white/12 px-3 py-1">Android</span>
-            <span className="rounded-full border border-white/12 px-3 py-1">Waitlist live</span>
-            <span className="rounded-full border border-white/12 px-3 py-1">{appName} API soon</span>
+            <span className="rounded-full border border-white/12 px-3 py-1">{t("platformIos")}</span>
+            <span className="rounded-full border border-white/12 px-3 py-1">{t("platformAndroid")}</span>
+            <span className="rounded-full border border-white/12 px-3 py-1">{t("platformWaitlist")}</span>
+            <span className="rounded-full border border-white/12 px-3 py-1">{t("platformApi")} </span>
           </div>
         </motion.div>
 
@@ -91,4 +94,3 @@ export function Hero({ hero, appName }: { hero: HeroContent; appName: string }) 
     </section>
   );
 }
-

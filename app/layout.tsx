@@ -1,11 +1,14 @@
 import type { Metadata } from "next";
 import { Manrope, Plus_Jakarta_Sans } from "next/font/google";
 
-import { ThemeScript } from "@/components/theme-script";
+import { IntlProvider } from "@/components/intl-provider";
+import { ThemeProvider } from "@/components/theme-provider";
 import { getSiteContent } from "@/lib/storage";
-import { hexToRgb } from "@/lib/utils";
+import { hexToRgb, mixHex } from "@/lib/utils";
 
 import "./globals.css";
+
+export const dynamic = "force-dynamic";
 
 const display = Plus_Jakarta_Sans({
   subsets: ["latin"],
@@ -47,15 +50,19 @@ export default async function RootLayout({
     "--accent": hexToRgb(content.theme.primary),
     "--accent-2": hexToRgb(content.theme.secondary),
     "--accent-3": hexToRgb(content.theme.tertiary),
-    "--surface": hexToRgb(content.theme.surface),
-    "--text": hexToRgb(content.theme.text),
+    "--surface-dark": hexToRgb(content.theme.surface),
+    "--surface-strong-dark": mixHex(content.theme.surface, "#000000", 0.28),
+    "--surface-soft-dark": mixHex(content.theme.surface, "#ffffff", 0.08),
+    "--text-dark": hexToRgb(content.theme.text),
+    "--muted-dark": mixHex(content.theme.text, content.theme.surface, 0.28),
   } as React.CSSProperties;
 
   return (
-    <html lang="en" data-theme="dark" suppressHydrationWarning>
+    <html lang="en" suppressHydrationWarning>
       <body className={`${display.variable} ${body.variable}`} style={themeVars}>
-        <ThemeScript />
-        {children}
+        <ThemeProvider>
+          <IntlProvider>{children}</IntlProvider>
+        </ThemeProvider>
       </body>
     </html>
   );

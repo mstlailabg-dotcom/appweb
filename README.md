@@ -17,7 +17,7 @@ It includes:
 - Waitlist submission system with validation and basic anti-spam protection
 - Protected admin panel at `/myrifat`
 - First-run installer for admin setup
-- JSON-based CMS storage with image uploads
+- Supabase-backed CMS storage with Supabase Storage image uploads
 
 ## Run locally
 
@@ -43,7 +43,7 @@ Use it to create:
 - Admin email
 - Admin password
 
-This initializes the JSON-backed CMS and signs you into the dashboard.
+This initializes the Supabase-backed CMS and signs you into the dashboard.
 
 ## Production build
 
@@ -56,30 +56,30 @@ npm run start
 
 1. Push the project to GitHub.
 2. Import the repository into Vercel.
-3. Deploy with the default Next.js settings.
-4. After the first deploy, open `/myrifat` and complete the installer.
+3. Create a Supabase project.
+4. Run `supabase/schema.sql` in the Supabase SQL editor.
+5. Add these Vercel environment variables:
+
+```bash
+NEXT_PUBLIC_SUPABASE_URL=
+SUPABASE_SERVICE_ROLE_KEY=
+NEXT_PUBLIC_SUPABASE_UPLOADS_BUCKET=uploads
+```
+
+6. Deploy with the default Next.js settings.
+7. After the first deploy, open `/myrifat` and complete the installer.
 
 ## Storage
 
-Content is stored in JSON files created automatically in:
+Content is stored in Supabase tables:
 
-```bash
-data/site/
-```
+- `site_content` for landing page copy, theme, screenshots, and footer
+- `blogs` for blog posts
+- `waitlist` for waitlist submissions
+- `admin_config` for installer/admin account state
+- `admin_sessions` for admin sessions
 
-Key files:
-
-- `content.json` for landing page copy, theme, screenshots, and footer
-- `blogs.json` for blog posts
-- `waitlist.json` for waitlist submissions
-- `admin.json` for installer/admin account state
-- `sessions.json` for admin sessions
-
-Uploaded files are saved in:
-
-```bash
-public/uploads/
-```
+Uploaded files are stored in the public Supabase Storage bucket configured by `NEXT_PUBLIC_SUPABASE_UPLOADS_BUCKET`.
 
 ## Security notes
 
@@ -98,4 +98,4 @@ public/uploads/
 ## Verification completed
 
 - `npm run typecheck`
-- `npm run build`
+- `npm run build` with Supabase env vars configured

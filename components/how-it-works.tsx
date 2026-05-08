@@ -3,10 +3,12 @@ import { AnimatedSection } from "@/components/ui/animated-section";
 import { SectionHeading } from "@/components/ui/section-heading";
 
 export function HowItWorks({
+  eyebrow,
   title,
   description,
   steps,
 }: {
+  eyebrow: string;
   title: string;
   description: string;
   steps: StepItem[];
@@ -14,7 +16,7 @@ export function HowItWorks({
   return (
     <AnimatedSection className="px-4 py-20 sm:px-6 lg:py-28">
       <div className="mx-auto max-w-7xl">
-        <SectionHeading eyebrow="Workflow" title={title} description={description} />
+        <SectionHeading eyebrow={eyebrow} title={title} description={description} />
         <div className="mt-12 grid gap-6 lg:grid-cols-4">
           {steps.map((step, index) => (
             <div key={`${step.title}-${index}`} className="rounded-[2rem] border border-white/12 bg-white/8 p-6 shadow-panel backdrop-blur-2xl">
@@ -30,4 +32,3 @@ export function HowItWorks({
     </AnimatedSection>
   );
 }
-

@@ -4,10 +4,12 @@ import { AnimatedSection } from "@/components/ui/animated-section";
 import { SectionHeading } from "@/components/ui/section-heading";
 
 export function FeaturesSection({
+  eyebrow,
   title,
   description,
   features,
 }: {
+  eyebrow: string;
   title: string;
   description: string;
   features: FeatureItem[];
@@ -15,7 +17,7 @@ export function FeaturesSection({
   return (
     <AnimatedSection id="features" className="px-4 py-20 sm:px-6 lg:py-28">
       <div className="mx-auto max-w-7xl">
-        <SectionHeading eyebrow="Features" title={title} description={description} />
+        <SectionHeading eyebrow={eyebrow} title={title} description={description} />
         <div className="mt-12 grid gap-6 md:grid-cols-2 xl:grid-cols-4">
           {features.map((feature, index) => {
             const Icon = getIcon(feature.icon);
@@ -38,4 +40,3 @@ export function FeaturesSection({
     </AnimatedSection>
   );
 }
-

@@ -3,6 +3,8 @@ import { AdminInstallView, AdminLoginView } from "@/components/admin/admin-auth"
 import { hasActiveAdminSession, isInstalled } from "@/lib/auth";
 import { getAdminConfig, getBlogs, getSiteContent, getWaitlist } from "@/lib/storage";
 
+export const dynamic = "force-dynamic";
+
 export default async function AdminPage() {
   const installed = await isInstalled();
 

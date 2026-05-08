@@ -1,0 +1,308 @@
+{
+  "Brand": {
+    "appName": "Mr Chats",
+    "taglineShort": "O app premium de conversas para equipes e comunidades modernas."
+  },
+  "Nav": {
+    "home": "Início",
+    "features": "Recursos",
+    "blog": "Blog",
+    "developers": "Desenvolvedores",
+    "careers": "Carreiras",
+    "donate": "Doar",
+    "language": "Idioma"
+  },
+  "Navbar": {
+    "tagline": "Conversas móveis premium",
+    "language": "Idioma"
+  },
+  "Hero": {
+    "eyebrow": "Uma plataforma premium de mensagens móveis",
+    "title": "Mensagens calmas e cinematográficas para quem se importa com a sensação do software.",
+    "tagline": "O Mr Chats combina privacidade, elegância visual e ferramentas pensadas em uma experiência móvel refinada.",
+    "description": "Feito para equipes, criadores e comunidades que querem um app de mensagens com bom gosto. Cada superfície é otimizada para clareza, velocidade e confiança.",
+    "primaryCta": "Baixar app",
+    "secondaryCta": "Entrar na lista",
+    "statLabel": "Pedidos de acesso antecipado",
+    "statValue": "28K+",
+    "whySwitchTitle": "Por que as pessoas mudam",
+    "whySwitchDescription": "Conversas mais limpas, compartilhamento de mídia refinado e uma interface móvel com atmosfera real.",
+    "platformIos": "iOS",
+    "platformAndroid": "Android",
+    "platformWaitlist": "Lista ativa",
+    "platformApi": "API do Mr Chats em breve"
+  },
+  "Showcase": {
+    "eyebrow": "Vitrine do app",
+    "title": "Cada tela parece intencional.",
+    "description": "Da primeira mensagem à última notificação, cada interface foi projetada para parecer premium, útil e com ritmo bonito.",
+    "carouselEyebrow": "Carrossel",
+    "carouselTitle": "Superfícies prontas para motion",
+    "carouselDescription": "Uma faixa horizontal de telas polidas para destacar recursos, contar lançamentos ou mostrar demos a investidores.",
+    "sceneLabel": "Cena"
+  },
+  "Features": {
+    "eyebrow": "Recursos",
+    "title": "Construído como um produto flagship, não como um template.",
+    "description": "Uma base polida para mensagens seguras, colaboração expressiva e crescimento limpo para admins.",
+    "items": {
+      "private": {
+        "title": "Privado por padrão",
+        "description": "Conversas, mídia e momentos parecem intencionais com fluxos seguros criados para conversas modernas."
+      },
+      "sync": {
+        "title": "Sincronização instantânea",
+        "description": "Vá do celular ao desktop sem perder contexto, rascunhos ou ritmo visual."
+      },
+      "voice": {
+        "title": "Voz com clareza",
+        "description": "Chamadas nítidas, áudio espacial e transições suaves fazem cada ligação parecer premium."
+      },
+      "spaces": {
+        "title": "Espaços inteligentes",
+        "description": "Crie salas por tema, coleções e áreas compartilhadas que permanecem organizadas automaticamente."
+      },
+      "expression": {
+        "title": "Expressão rica",
+        "description": "Reações animadas, compartilhamento pronto para stickers e temas pessoais deixam a caixa de entrada mais humana."
+      },
+      "control": {
+        "title": "Controle focado",
+        "description": "Filtre o ruído, fixe o que importa e escolha exatamente como o app parece e se comporta."
+      },
+      "media": {
+        "title": "Mídia rápida",
+        "description": "Envie fotos, arquivos e links com prévias que abrem rápido até em conexões mais lentas."
+      },
+      "developer": {
+        "title": "Pronto para devs",
+        "description": "Uma API moderna, webhooks e ferramentas de equipe abrem o app para criadores e integrações."
+      }
+    }
+  },
+  "Workflow": {
+    "eyebrow": "Fluxo",
+    "title": "Como funciona",
+    "description": "Uma jornada sem fricção da instalação ao uso diário, pensada para onboarding rápido e retenção profunda.",
+    "items": {
+      "create": {
+        "title": "Crie seu espaço",
+        "description": "Comece com seu perfil, escolha um tema visual e convide as pessoas que mais importam."
+      },
+      "organize": {
+        "title": "Organize conversas",
+        "description": "Use salas, fixações rápidas e controles inteligentes para separar trabalho e vida."
+      },
+      "share": {
+        "title": "Compartilhe melhor",
+        "description": "Envie voz, mídia, links e arquivos em interfaces otimizadas para velocidade e clareza."
+      },
+      "grow": {
+        "title": "Cresça com confiança",
+        "description": "Expanda com ferramentas para desenvolvedores, recursos de comunidade e ajustes pensados para confiança."
+      }
+    }
+  },
+  "Home": {
+    "developersEyebrow": "Desenvolvedores",
+    "developersTitle": "Uma superfície de API tão polida quanto o app.",
+    "developersDescription": "Crie bots de comunidade, ferramentas de moderação, dashboards analíticos e fluxos personalizados com uma experiência limpa para devs.",
+    "developersCta": "Explorar acesso para devs",
+    "badges": {
+      "webhooks": "Webhooks",
+      "restApi": "REST API",
+      "roleSync": "Sincronização de papéis",
+      "moderation": "Eventos de moderação",
+      "oauth": "Pronto para OAuth"
+    },
+    "careersTitle": "Carreiras",
+    "careersDescription": "Estamos construindo com cuidado em produto, motion, comunidade e infraestrutura.",
+    "careersMeta": "Amigável para remoto, focado em craft e entregando com intenção.",
+    "donateTitle": "Doar",
+    "donateDescription": "Apoie ferramentas centradas em privacidade, educação para criadores e desenvolvimento sustentável de produto.",
+    "donateMeta": "Roadmap apoiado pela comunidade"
+  },
+  "BlogPreview": {
+    "eyebrow": "Journal",
+    "title": "Novas ideias do time de produto.",
+    "description": "Atualizações, notas de lançamento, filosofia de design e histórias de infraestrutura publicadas pelo painel admin integrado.",
+    "viewAll": "Ver todas as publicações",
+    "readArticle": "Ler artigo"
+  },
+  "BlogIndex": {
+    "eyebrow": "Blog",
+    "title": "Histórias por trás do produto.",
+    "description": "Notas de lançamento, decisões de design, atualizações de engenharia e pensamento de produto premium publicados pelo CMS integrado.",
+    "readArticle": "Ler artigo",
+    "notFound": "Post não encontrado"
+  },
+  "Cta": {
+    "eyebrow": "Download + lista",
+    "title": "Baixe o app e leve sua turma para uma caixa de entrada mais calma.",
+    "description": "Disponível para iPhone e Android, com handoff por QR para instalação instantânea e lista de espera para próximos lançamentos.",
+    "appStoreLabel": "Baixar na App Store",
+    "googlePlayLabel": "Baixar no Google Play",
+    "qrLabel": "Handoff por QR",
+    "qrDescription": "Escaneie o código no desktop para ir direto ao fluxo de download no celular."
+  },
+  "Waitlist": {
+    "nameLabel": "Nome",
+    "namePlaceholder": "Seu nome",
+    "emailLabel": "Email",
+    "emailPlaceholder": "you@example.com",
+    "messageLabel": "Mensagem",
+    "optional": "(opcional)",
+    "messagePlaceholder": "Conte como você planeja usar o app.",
+    "submit": "Entrar na lista",
+    "submitting": "Enviando...",
+    "success": "Você está na lista. Entraremos em contato quando a próxima versão estiver pronta.",
+    "defaultError": "Algo deu errado."
+  },
+  "Footer": {
+    "title": "Mr Chats",
+    "description": "Mensagens móveis premium com linguagem visual marcante, controles cuidadosos e bases seguras.",
+    "navigation": "Navegação",
+    "languages": "Idiomas",
+    "blogIndex": "Índice do blog",
+    "admin": "Admin",
+    "copyright": "Copyright 2026 Mr Chats. Todos os direitos reservados."
+  },
+  "AdminAuth": {
+    "badge": "Admin do Mr Chats",
+    "emailLabel": "Email admin",
+    "emailPlaceholder": "admin@example.com",
+    "passwordLabel": "Senha",
+    "passwordPlaceholder": "Pelo menos 8 caracteres",
+    "storageModeTitle": "Modo de armazenamento Supabase",
+    "storageModeDescription": "O armazenamento pronto para produção com Supabase está ativado por padrão. O instalador cria a conta admin protegida e popula automaticamente as tabelas de conteúdo, blog, lista e sessões.",
+    "working": "Trabalhando...",
+    "defaultError": "Algo deu errado.",
+    "installTitle": "Instalador inicial",
+    "installDescription": "Crie a conta admin para /myrifat e inicialize o CMS, blog, controles de tema e armazenamento da lista com Supabase.",
+    "installButton": "Concluir configuração",
+    "loginTitle": "Acesso admin seguro",
+    "loginDescription": "Entre para gerenciar o conteúdo da landing page, enviar imagens, publicar posts e revisar inscrições da lista.",
+    "loginButton": "Entrar no painel"
+  },
+  "Admin": {
+    "tabs": {
+      "content": "Conteúdo",
+      "visuals": "Visuais",
+      "blog": "Blog",
+      "waitlist": "Lista"
+    },
+    "headerEyebrow": "Painel admin",
+    "headerTitle": "Gerencie toda a experiência premium de um só lugar.",
+    "headerDescription": "Atualize textos do hero, cores do tema, screenshots, links do rodapé, posts e inscrições. As mudanças ficam salvas no Supabase com proteção segura.",
+    "signedInAs": "Conectado como",
+    "latestWaitlist": "Última inscrição",
+    "noSubmissions": "Ainda não há inscrições",
+    "refresh": "Atualizar",
+    "logout": "Sair",
+    "waitlistCount": "Lista",
+    "blogsCount": "Blogs",
+    "globalContentTitle": "Conteúdo global",
+    "globalContentDescription": "Branding, textos da navbar, hero, labels de CTA e detalhes do rodapé.",
+    "sectionsFooterTitle": "Seções e rodapé",
+    "sectionsFooterDescription": "Edite títulos do showcase, textos de seção, CTA, navegação e links sociais.",
+    "themeControlsTitle": "Controles de tema",
+    "themeControlsDescription": "Atualize a paleta principal e as cores-base usadas no site.",
+    "heroMediaTitle": "Mockups do hero e QR",
+    "heroMediaDescription": "Cole URLs ou envie novos assets diretamente para o armazenamento com Supabase.",
+    "featureMediaTitle": "Cards, passos e screenshots",
+    "featureMediaDescription": "Edite os assets visuais e o conteúdo ligado a cada superfície.",
+    "postsTitle": "Posts",
+    "postsDescription": "Selecione um post existente ou crie um novo.",
+    "editorTitle": "Editor",
+    "editorDescription": "Gerencie metadados do blog, capa e conteúdo longo.",
+    "waitlistTitle": "Inscrições da lista",
+    "waitlistDescription": "Pedidos de entrada armazenados com segurança no Supabase com validação e proteção anti-spam.",
+    "buttons": {
+      "addItem": "Adicionar item",
+      "addLink": "Adicionar link",
+      "addFeature": "Adicionar recurso",
+      "addStep": "Adicionar passo",
+      "addScreenshot": "Adicionar screenshot",
+      "remove": "Remover",
+      "saveSiteContent": "Salvar conteúdo",
+      "saveVisualSettings": "Salvar visuais",
+      "upload": "Enviar",
+      "newPost": "Novo post",
+      "uploadCover": "Enviar capa",
+      "saving": "Salvando...",
+      "updateBlog": "Atualizar blog",
+      "publishBlog": "Publicar blog",
+      "delete": "Excluir"
+    },
+    "fields": {
+      "appName": "Nome do app",
+      "shortTagline": "Tagline curta",
+      "languageLabel": "Label de idioma",
+      "heroEyebrow": "Eyebrow do hero",
+      "heroTitle": "Título do hero",
+      "heroTagline": "Tagline do hero",
+      "heroDescription": "Descrição do hero",
+      "primaryCta": "CTA primária",
+      "secondaryCta": "CTA secundária",
+      "heroStatLabel": "Label da métrica",
+      "heroStatValue": "Valor da métrica",
+      "showcaseHeading": "Título do showcase",
+      "showcaseDescription": "Descrição do showcase",
+      "featuresHeading": "Título dos recursos",
+      "featuresDescription": "Descrição dos recursos",
+      "stepsHeading": "Título dos passos",
+      "stepsDescription": "Descrição dos passos",
+      "blogHeading": "Título do blog",
+      "blogDescription": "Descrição do blog",
+      "ctaTitle": "Título do CTA",
+      "ctaDescription": "Descrição do CTA",
+      "footerTitle": "Título do rodapé",
+      "footerDescription": "Descrição do rodapé",
+      "navigationItems": "Itens de navegação",
+      "socialLinks": "Links sociais",
+      "features": "Recursos",
+      "howItWorksSteps": "Passos de funcionamento",
+      "screenshots": "Screenshots",
+      "title": "Título",
+      "slug": "Slug",
+      "excerpt": "Resumo",
+      "category": "Categoria",
+      "readTime": "Tempo de leitura",
+      "publishDate": "Data de publicação",
+      "coverImageUrl": "URL da capa",
+      "content": "Conteúdo",
+      "date": "Data",
+      "name": "Nome",
+      "email": "Email",
+      "message": "Mensagem"
+    },
+    "placeholders": {
+      "newItem": "Novo item",
+      "newLink": "Novo",
+      "newFeature": "Novo recurso",
+      "newFeatureDescription": "Descreva o recurso.",
+      "newStep": "Novo passo",
+      "newStepDescription": "Descreva o passo.",
+      "newScreen": "Nova tela",
+      "newScreenDescription": "Descreva esta tela.",
+      "startHere": "## Comece aqui\n\nEscreva aqui o conteúdo do seu post.",
+      "noMessage": "Sem mensagem"
+    },
+    "messages": {
+      "siteContentSaved": "Conteúdo salvo.",
+      "saveFailed": "Falha ao salvar.",
+      "blogUpdated": "Blog atualizado.",
+      "blogCreated": "Blog criado.",
+      "blogSaveFailed": "Falha ao salvar o blog.",
+      "deleteConfirm": "Excluir este post?",
+      "blogDeleted": "Blog excluído.",
+      "deleteFailed": "Falha ao excluir.",
+      "waitlistRefreshed": "Lista atualizada.",
+      "refreshFailed": "Falha ao atualizar.",
+      "heroImageUploaded": "Imagem do hero enviada.",
+      "qrImageUploaded": "Imagem do QR enviada.",
+      "screenshotUploaded": "Screenshot enviado.",
+      "blogCoverUploaded": "Capa do blog enviada."
+    }
+  }
+}
